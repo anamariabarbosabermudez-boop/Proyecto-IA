@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAT EMPRESA</title>
+</head>
+<body>
+    <h1>LABORATORIO CGR DOÑA JUANA</h1>
+    <img src="C:\Users\ana.barbosa\Downloads\Proyecto IA\Logo_horizontal sin fondo.png" width=10%>
+    <h3>Abre el chat bot <br><br><img src="C:\Users\ana.barbosa\Downloads\Proyecto IA\Flecha_arriba.png" width="45"></h3>
+   <h1>Bienvenidos a la empresa CGR Doña Juana</h1>
+    
+    <p>Somos una empresa que desarrollo análisis ambientales para el cumplimiento de la normatividad vigente.</p>
+
+    <h2>¿Quiénes somos?</h2>
+    <p>Con más de 10 años de experiencia, contamos con un equipo competente y calificado para el desarrollo de técnicas analíticas que trabaja en el cumplimiento de las necesidades y expectativas de sus clientes.</p>
+
+    <h2>Nuestra misión</h2>
+    <p>Brindar servicios para el monitoreo, análisis y emisión de informes de control de las matrices ambientales como agua y suelo.</p>
+
+    <h2>Contáctanos</h2>
+    <p>Email: coordinador.laboratorio@cgr-bogota.com</p>
+    <p>Teléfono: +57 6013848830</p>
+
+<a href="https://youtu.be/isUxJllQndI?si=5zHBouWd8rShvqbz" target="_blank">
+<iframe width="560" height="315" 
+
+    src="https://www.youtube.com/embed/TU_CODIGO_DEL_VIDEO" 
+
+    frameborder="0" allowfullscreen>
+
+</iframe>
+</a>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      margin: 40px;
+    }
+
+    h1 {
+      color: #005357;
+      text-align: center;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    a {
+      color: #008FA3;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <script type="text/javascript">
+
+  (function(d, t) {
+
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+
+      v.onload = function() {
+
+        window.voiceflow.chat.load({
+
+          verify: { projectID: '688a19fdc70ad225a5cf5e23' },
+
+          url: 'https://general-runtime.voiceflow.com',
+
+          versionID: 'production',
+
+          voice: {
+
+            url: "https://runtime-api.voiceflow.com"
+
+          }
+
+        });
+
+      }
+
+      v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+
+  })(document, 'script');
+
+</script>
+</body>
+</html>
